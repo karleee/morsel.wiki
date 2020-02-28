@@ -12,5 +12,7 @@
  * Adding photos to reviews for restaurants
 
 ## 4. Search & Map API
+ * Searching for a restaurant by name or location
+ * Displaying markers of restaurant locations on a map API
 
 ## 5. Production README
